@@ -1,4 +1,6 @@
-{
+// Menu contents. Edit, then reload the extension on chrome://extensions.
+// Item types are described at the top of menu.js.
+export default {
   "Counter": {
     "counterstrings": {
       "30": "*3*5*7*9*12*15*18*21*24*27*30*",
@@ -400,4 +402,4 @@
       "in  between"
     ]
   }
-}
+};
