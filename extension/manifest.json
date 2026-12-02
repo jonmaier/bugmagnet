@@ -1,0 +1,16 @@
+{
+	"name": "Bug Magnet JM",
+	"description": "Right-click context menu to help with exploratory testing",
+	"version": "4.3",
+	"manifest_version": 3,
+	"permissions": ["contextMenus", "storage", "scripting", "clipboardWrite"],
+	"host_permissions": ["<all_urls>"],
+	"background": {
+		"service_worker": "background.js",
+		"type": "module"
+	},
+	"icons": {
+		"128": "magnet.png",
+		"16": "magnet-16.png"
+	}
+}

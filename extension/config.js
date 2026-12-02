@@ -1,4 +1,6 @@
-{
+// Menu contents. Edit, then reload the extension on chrome://extensions.
+// Item types are described at the top of menu.js.
+export default {
   "Counter": {
     "counterstrings": {
       "30": "*3*5*7*9*12*15*18*21*24*27*30*",
@@ -314,5 +316,90 @@
         }
       }
     }
+  },
+  "Dates and Times": {
+    "Valid formats": [
+      "2026-02-04",
+      "02/04/2026",
+      "04/02/2026",
+      "2026-02-04T13:45:30Z",
+      "2026-02-04T23:59:59+14:00",
+      "2026-02-04T00:00:00-12:00"
+    ],
+    "Leap days": [
+      "2024-02-29",
+      "2025-02-29"
+    ],
+    "Invalid dates": [
+      "2026-02-30",
+      "0000-00-00",
+      "99/99/9999"
+    ]
+  },
+  "Phone Numbers": {
+    "International": [
+      "+1 415 555 2671",
+      "+44 20 7946 0958",
+      "+81 3-1234-5678"
+    ],
+    "Local oddities": [
+      "(415)555-2671",
+      "0044 20 7946 0958",
+      "555",
+      "0000000000"
+    ],
+    "Extensions": [
+      "+1 415 555 2671 x1234"
+    ]
+  },
+  "Booleans and Nullish": [
+    "true",
+    "false",
+    "True",
+    "FALSE",
+    "1",
+    "0",
+    "yes",
+    "no",
+    "on",
+    "off",
+    "null",
+    "undefined"
+  ],
+  "JSON Samples": {
+    "Valid JSON": [
+      "{\"a\":1,\"b\":\"text\"}",
+      "[1,2,3]"
+    ],
+    "Invalid JSON": [
+      "{a:1}",
+      "{\"a\":}",
+      "{\"a\":1,}"
+    ]
+  },
+  "File Paths": {
+    "Windows": "C:\\Users\\Alice\\Documents\\file.txt",
+    "Unix": "/etc/hosts",
+    "Traversal": [
+      "../../etc/passwd",
+      "..\\\\..\\\\Windows\\\\System32"
+    ],
+    "Weird filename": "report.final.v1 (copy).pdf"
+  },
+  "Auth and Passwords": {
+    "Length edges": [
+      "a",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "Complex": [
+      "P@ssw0rd!",
+      "Tr0ub4dor&3"
+    ],
+    "Whitespace": [
+      " leading",
+      "trailing ",
+      "in  between"
+    ]
   }
-}
+};
